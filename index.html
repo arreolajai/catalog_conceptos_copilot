@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#071a2f" />
+  <meta name="description" content="Catalogo tecnico multidisciplinario, captura de campo y reportes offline" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>Ingenieria 360</title>
+</head>
+<body>
+  <div id="privacy" class="modal hidden"><div class="modal-card"><h2>Informacion confidencial</h2><p>No compartas, publiques ni transfieras datos, fotografias o reportes sin autorizacion.</p><button id="acceptPrivacy" class="btn primary">Aceptar y continuar</button></div></div>
+  <header class="topbar"><div><span class="brand-mark">I360</span><div><h1 id="appTitle">Ingenieria 360</h1><small id="connection">Datos locales</small></div></div><button id="installBtn" class="btn ghost hidden">Instalar</button></header>
+  <div class="shell">
+    <aside class="sidebar"><nav id="nav"></nav><div class="storage"><small>Almacenamiento local</small><div class="bar"><i id="storageBar"></i></div><small id="storageText">Calculando...</small></div></aside>
+    <main id="app"></main>
+  </div>
+  <nav id="mobileNav" class="mobile-nav"></nav>
+  <div id="toast" class="toast"></div>
+  <input id="filePicker" type="file" hidden />
+  <script src="app.js"></script>
+</body>
+</html>

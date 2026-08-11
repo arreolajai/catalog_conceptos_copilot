@@ -1,0 +1,11 @@
+{
+  "name":"Ingenieria 360 - Catalogos y Reportes",
+  "short_name":"Ingenieria360",
+  "start_url":"./index.html",
+  "scope":"./",
+  "display":"standalone",
+  "background_color":"#071a2f",
+  "theme_color":"#071a2f",
+  "description":"PWA offline para catalogos tecnicos, activos, inspecciones y reportes.",
+  "icons":[{"src":"icons/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
